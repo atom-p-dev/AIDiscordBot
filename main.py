@@ -108,8 +108,5 @@ async def save(ctx):
     party_manager.save_party(party)
     await ctx.send("Party Saved")
 
-    #save model
-
-
 bot.run(token, log_handler=handler, log_level = logging.DEBUG)
 
