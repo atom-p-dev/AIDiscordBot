@@ -6,7 +6,7 @@ PARTY_FILE = 'party.json'
 def save_party(party):
     party_data = [
         {
-            'user_name': str(char.user),
+            'user': str(char.user),
             'name': str(char.name),
             'dnd_class': str(char.dnd_class),
         }
